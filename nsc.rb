@@ -5,12 +5,12 @@
 class Nsc < Formula
   desc "Container-optimized cloud infrastructure that just works."
   homepage "https://namespace.so/"
-  version "0.0.601"
+  version "0.0.602"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_darwin_amd64.tar.gz"
-      sha256 "436b58b35d242195787de1758ad6a47c026465d740f598de8da088f0d5210989"
+      url "https://get.namespace.so/packages/nsc/v0.0.602/nsc_0.0.602_darwin_amd64.tar.gz"
+      sha256 "5da0b1b318eb58d098b6a89607260d69cbc01adb3e3f630e2d87979f0e39e6a2"
 
       define_method(:install) do
         bin.install "nsc"
@@ -19,8 +19,8 @@ class Nsc < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_darwin_arm64.tar.gz"
-      sha256 "2770aa4560c1ae3416b9fba55e46775312266b9e22cc59d55bf2368bb7bd48cd"
+      url "https://get.namespace.so/packages/nsc/v0.0.602/nsc_0.0.602_darwin_arm64.tar.gz"
+      sha256 "4ec61f201b5b66e2f1b686af26ad0d3faf078c3086f2b3a7427daa383b54e8d7"
 
       define_method(:install) do
         bin.install "nsc"
@@ -32,8 +32,8 @@ class Nsc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_linux_amd64.tar.gz"
-      sha256 "43065467334d893bb484150497e89ae4f53e72a24c142fdec9d89536f6f1c9d3"
+      url "https://get.namespace.so/packages/nsc/v0.0.602/nsc_0.0.602_linux_amd64.tar.gz"
+      sha256 "6fa126de34747fe94c5a7353892aa99e5e86f68c6b6c2152385b8824213e61cc"
       define_method(:install) do
         bin.install "nsc"
         bin.install "docker-credential-nsc"
@@ -41,8 +41,8 @@ class Nsc < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_linux_arm64.tar.gz"
-      sha256 "fe83ece267bfadcd77b8e1e22e423335b56b1f6fd1cb774dc999024aa5ed79ee"
+      url "https://get.namespace.so/packages/nsc/v0.0.602/nsc_0.0.602_linux_arm64.tar.gz"
+      sha256 "0b3b733d609e332adef0225c5bca78abfb6beb846b17e5ccd2c654c654f100d5"
       define_method(:install) do
         bin.install "nsc"
         bin.install "docker-credential-nsc"
