@@ -5,20 +5,20 @@
 class Ns < Formula
   desc "Developer platform with a unified experience from development to production."
   homepage "https://namespacelabs.com/"
-  version "0.0.606"
+  version "0.0.607"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.namespace.so/packages/ns/v0.0.606/ns_0.0.606_darwin_amd64.tar.gz"
-      sha256 "09ed460319addb7c5deac4c1a88e7520af4d094cd028fb5a4ef18e0254f9ee3a"
+      url "https://get.namespace.so/packages/ns/v0.0.607/ns_0.0.607_darwin_amd64.tar.gz"
+      sha256 "91845cd8250d1368cdfcce0fb3c7d2fe3c7fc0bd5f266605ad3ab8a4a5ab094b"
 
       define_method(:install) do
         bin.install "ns"
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.namespace.so/packages/ns/v0.0.606/ns_0.0.606_darwin_arm64.tar.gz"
-      sha256 "6842f9f82e44f931cc6c36205b6a47e22f3f15ba1c4e7b2a17aed971d6975bc5"
+      url "https://get.namespace.so/packages/ns/v0.0.607/ns_0.0.607_darwin_arm64.tar.gz"
+      sha256 "b8b2a81e0e4d0491eed2c7ba7aa7600227f2bcb33bd6a05b055abf7d4370a07b"
 
       define_method(:install) do
         bin.install "ns"
@@ -28,15 +28,15 @@ class Ns < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/ns/v0.0.606/ns_0.0.606_linux_amd64.tar.gz"
-      sha256 "d7306121861e792dc1c704d549c147bf4f3240b0ee08752764d07e36f2cb9e03"
+      url "https://get.namespace.so/packages/ns/v0.0.607/ns_0.0.607_linux_amd64.tar.gz"
+      sha256 "929f8a569f6710c43a71dd89cae67f7dd9aec80731f2077001ed90df6753aacc"
       define_method(:install) do
         bin.install "ns"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/ns/v0.0.606/ns_0.0.606_linux_arm64.tar.gz"
-      sha256 "f483fea4e91b2aed0989a5f356521e66f3d9d38c408ed381fd0ca55753e1e75c"
+      url "https://get.namespace.so/packages/ns/v0.0.607/ns_0.0.607_linux_arm64.tar.gz"
+      sha256 "ce51437c5e39d2b5f5059517929d12b2184a66531cfcb5e6096755cb32cfafcd"
       define_method(:install) do
         bin.install "ns"
       end
