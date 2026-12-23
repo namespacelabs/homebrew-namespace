@@ -5,20 +5,20 @@
 class Ns < Formula
   desc "Developer platform with a unified experience from development to production."
   homepage "https://namespacelabs.com/"
-  version "0.0.612"
+  version "0.0.613"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.namespace.so/packages/ns/v0.0.612/ns_0.0.612_darwin_amd64.tar.gz"
-      sha256 "71a85509039558a4acd1045fe6c52e79d7136cc35f311cfb747a305004c7ab77"
+      url "https://get.namespace.so/packages/ns/v0.0.613/ns_0.0.613_darwin_amd64.tar.gz"
+      sha256 "fb196f66692ca2bf3dbf1a3cdbcc710dc90c49f27c8e2af37a876ee1c07e2b0f"
 
       define_method(:install) do
         bin.install "ns"
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.namespace.so/packages/ns/v0.0.612/ns_0.0.612_darwin_arm64.tar.gz"
-      sha256 "129517f37cb62660640545cc213dd393ce88c14a94c39ffe1e1692ced7b3904d"
+      url "https://get.namespace.so/packages/ns/v0.0.613/ns_0.0.613_darwin_arm64.tar.gz"
+      sha256 "78998cc5b8c84a35378d909c5dcee8b6332431266ad341f90397678bc2a3435b"
 
       define_method(:install) do
         bin.install "ns"
@@ -28,15 +28,15 @@ class Ns < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/ns/v0.0.612/ns_0.0.612_linux_amd64.tar.gz"
-      sha256 "62e4af84ad40ecbb7329f4dcaa5676056d0bccc6f7a29461e4d833b2e0386117"
+      url "https://get.namespace.so/packages/ns/v0.0.613/ns_0.0.613_linux_amd64.tar.gz"
+      sha256 "c2cc0e8e208e0057ee91274fd28ed985529f44ecc71a7ee215953ad51afcd03a"
       define_method(:install) do
         bin.install "ns"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.namespace.so/packages/ns/v0.0.612/ns_0.0.612_linux_arm64.tar.gz"
-      sha256 "fa02c11057adb91c05c402919768c6d142d800429cfd63f605215fef7644b577"
+      url "https://get.namespace.so/packages/ns/v0.0.613/ns_0.0.613_linux_arm64.tar.gz"
+      sha256 "c3670263bdb676eb72b7fb0d9c9a531d3da8c4a7ae68702b88242af65239379b"
       define_method(:install) do
         bin.install "ns"
       end
@@ -44,7 +44,7 @@ class Ns < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       Note: ns collects usage telemetry. This data helps us build a better
       platform for you. You can learn more at https://namespace.so/telemetry.
 
